@@ -7,9 +7,9 @@
 5. SketchUp should now load the extension.
 
 
-# SketchUp Version Compatibility Matrix
+# OpenStudio SketchUp Plug-in Version Compatibility Matrix
 
-See the [OpenStudio Application Compatibility Matrix](https://github.com/openstudiocoalition/openstudio-sketchup-plugin/wiki/OpenStudio-SketchUp-Plug-in-Wiki/_edit) for more information about OpenStudio Application versions.
+See the [OpenStudio Application Version Compatibility Matrix](https://github.com/openstudiocoalition/openstudio-sketchup-plugin/wiki/OpenStudio-SketchUp-Plug-in-Wiki/_edit) for more information about OpenStudio Application versions.
 
 | Plug-in Version | Ruby 2.2.4        | Ruby 2.5.5                           |
 | --------------- | ----------------- | ------------------------------------ |
