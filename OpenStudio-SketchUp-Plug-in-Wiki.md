@@ -16,11 +16,9 @@
 
 See the [OpenStudio Application Version Compatibility Matrix](https://github.com/openstudiocoalition/OpenStudioApplication/wiki/OpenStudio-Application-Version-Compatibility-Matrix) for more information about OpenStudio Application versions.
 
-| Plug-in Version | Ruby  | SketchUp Version                     |
-| --------------- | ----- | ------------------------------------ |
-| v1.2.0          | 2.7.1 | SU 2021-2021, OS App 1.2.0 or higher |
-| v1.1.0          | 2.5.5 | SU 2019-2020, OS App 1.1.0 or higher |
-| v1.0.1          | 2.5.5 | SU 2019-2020, OS App 1.0.1 or higher |
-| v1.0.0          | 2.5.5 | SU 2019-2020, OS App 1.0.0 or higher |
+| SketchUp Version | Ruby  | OpenStudio Application |
+| ---------------- | ----- | ---------------------- |
+| SU 2021-2021     | 2.7.1 | OS App 1.2.0 or higher |
+| SU 2019-2020     | 2.5.5 | OS App 1.1.0           |
 
 The OpenStudio SketchUp Plug-in v1.0.0 and above may work with SketchUp 2017 and OS 2.9.1.  However, this configuration is not tested or supported.
