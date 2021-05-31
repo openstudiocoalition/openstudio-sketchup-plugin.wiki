@@ -1,7 +1,7 @@
 # Installation
 
-1. Install [OpenStudio Application](https://github.com/openstudiocoalition/OpenStudioApplication/)
-2. Download openstudio.rbz plugin
+1. Install desired [OpenStudio Application](https://github.com/openstudiocoalition/OpenStudioApplication/) version from [releases page](https://github.com/openstudiocoalition/OpenStudioApplication/releases)
+2. Download desired openstudio.rbz plugin from [releases page](https://github.com/openstudiocoalition/openstudio-sketchup-plugin/releases)
 3. Launch SketchUp desktop client. Navigate to: Window -> Extension Manager -> Install Extension -> Browse to openstudio.rbz
 4. A dialog box will prompt for root path of OpenStudio Application, e.g. 'C:\openstudioapplication-1.0.1'. It should automatically populate if the OpenStudio Application was installed to the default location.
 5. SketchUp should now load the extension.
