@@ -18,7 +18,9 @@ See the [OpenStudio Application Version Compatibility Matrix](https://github.com
 
 | SketchUp Version            | Ruby  | OpenStudio Application | OpenStudio SketchUp Plug-in |
 | --------------------------- | ----- | ---------------------- | --------------------------- |
-| SU Pro/Studio 2021-2023     | 2.7.1 | v1.2.0 or higher       | v1.2.0 or higher            |
+| SU Pro/Studio 2021-2023*    | 2.7.1 | v1.2.0 or higher       | v1.2.0 or higher            |
 | SU Pro/Studio 2019-2020     | 2.5.5 | v1.1.0 (v1.1.1 on Mac) | v1.1.0 or higher            |
+
+* SketchUp 2023 for Mac (x86 or M1) is not compatible with the OpenStudio SketchUp Plug-in, see [#133](https://github.com/openstudiocoalition/openstudio-sketchup-plugin/issues/133)
 
 The OpenStudio SketchUp Plug-in v1.0.0 and above may work with SketchUp 2017 and OS 2.9.1.  However, this configuration is not tested or supported.
