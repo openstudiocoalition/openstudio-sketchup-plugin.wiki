@@ -18,8 +18,8 @@ See the [OpenStudio Application Version Compatibility Matrix](https://github.com
 
 | SketchUp Version            | Ruby  | OpenStudio Application | OpenStudio SketchUp Plug-in |
 | --------------------------- | ----- | ---------------------- | --------------------------- |
-| SU Pro/Studio 2024          | 3.2.2 | In progress            | In progress                 |
-| SU Pro/Studio 2021-2023*    | 2.7.1 | v1.2.0 or higher       | v1.2.0 or higher            |
+| SU Pro/Studio 2024          | 3.2.2 | v1.8.0 or higher       | v1.8.0 or higher            |
+| SU Pro/Studio 2021-2023*    | 2.7.1 | v1.2.0 to v1.7.*       | v1.2.0 or higher            |
 | SU Pro/Studio 2019-2020     | 2.5.5 | v1.1.0 (v1.1.1 on Mac) | v1.1.0 or higher            |
 
 * SketchUp 2023 for Mac (x86 or M1) is not compatible with the OpenStudio SketchUp Plug-in, see [#133](https://github.com/openstudiocoalition/openstudio-sketchup-plugin/issues/133)
